@@ -1,0 +1,22 @@
+{
+  "name": "express-morgan-app",
+  "version": "1.0.0",
+  "description": "Aplicación minimal con Express y Morgan organizada en src/app.js",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "mocha tests/api.test.js --exit"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.4",
+    "supertest": "^7.1.4"
+  }
+}
