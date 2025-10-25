@@ -1,36 +1,56 @@
-# Express + Morgan (minimal)
+# 🚀 Express API + Tests
 
-Proyecto ejemplo: Node.js con Express y Morgan, organizado en `src/app.js`.
+> API REST minimalista con Express, Morgan y pruebas unitarias
 
-Requisitos
-- Node.js 14+ (Windows)
+## ⚡ Quick Start
 
-Instalación
-En PowerShell (ejecutar en la raíz del proyecto):
-
-```powershell
+```bash
 npm install
-```
-
-Ejecutar
-
-```powershell
 npm start
-# o
-node src/app.js
 ```
 
-Probar la ruta raíz (PowerShell):
+## 🧪 Testing
 
-```powershell
-Invoke-RestMethod -Uri http://localhost:3000 -UseBasicParsing
+```bash
+npm test
 ```
 
-Archivos principales
-- `src/app.js`: crea la aplicación Express y configura Morgan.
-- `package.json`: script `start`.
+## 📡 API Endpoints
 
-.gitignore
-- `node_modules/` está ignorado.
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/users` | Obtener todos los usuarios |
+| `GET` | `/users/:id` | Obtener usuario por ID |
+| `POST` | `/users` | Crear nuevo usuario |
 
-Licencia: MIT
+## 📁 Estructura
+
+```
+src/
+├── app.js           # App principal
+└── routes/
+    └── user.js      # Rutas de usuarios
+tests/
+└── api.test.js      # 5 pruebas unitarias
+```
+
+## 🛠️ Stack
+
+- **Node.js** + **Express.js**
+- **Morgan** (logging)
+- **Mocha** + **Supertest** (testing)
+
+## 📋 Ejemplo de uso
+
+```bash
+# Obtener usuarios
+curl http://localhost:3003/users
+
+# Crear usuario
+curl -X POST http://localhost:3003/users \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Juan","email":"juan@test.com"}'
+```
+
+---
+*Desarrollado con ❤️ para aprender testing*
